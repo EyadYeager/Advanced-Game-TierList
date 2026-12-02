@@ -4,7 +4,7 @@
 
 Final Fantasy XVI introduces a dynamic new combat system, very DMC-like and I really like it. It feels very smooth and the feeling of the hits are also pretty good. What I especially love the most are the Eikonic Abilites. There are so many of them and I wasn't expecting to get abilites from every single Eikon. I thought some will be missed, but as a reoccuring theme in this game for me it happily proved me wrong. The way you get the abilites are also so satisfying because you usually get them after a really long and hard-fought battle with a usually super cool boss fight. It felt really authentic how you got the abilites, it felt like the story was made first and then the game was thought about right after so from a gameplay standpoint getting the Odin abilites may have been weirdly late into the game but from the story perspective it felt perfectly correct and that is a reoccuring happenstance in this game and to me it really sells this game's story and world even more this way. That doesn't mean the gameplay isn't great, no the gameplay is super fun with the differnt Eikonic abilites you have and I love how you can mix match different ones. It just adds so much more to the gameplay loop and potential for differnt playstyles. I especially love the Ramuh and Shiva's abilites most then Bahamut, Titan and Odin, The other ones are nice but compared to the ones I have mentioned they seem quite simple, but definitly still fun.
 
-<img src="../img/FFXVI-EikonWheel.jpg" class="modal-smallimg">
+<img src="img/game/ffxvi/EikonWheel.jpg" class="modal-smallimg">
 
 ---
 
@@ -86,4 +86,4 @@ What I find exceptional in this game is the world. It feels very alive I love ho
 
 The voice acting in Final Fantasy XVI is top-notch. It truly feels authentic with the voice actors and the different accents every character has and how their upbringing and their history is clearly presented with even the way they speak. It really adds so much more depth to the characters and the world they live in. I especially love Clive's voice actor, he truly brings out the character's personality and emotions perfectly. The character development throughout the game is also very well done, with each character having their own unique arc and growth throughout the story. It truly makes you care about the characters and their journey. Clive has such a great voice actor who truly brings out his emotions so perfectly, especially whenever he started griveving, it felt so real and authentic. I really felt him, even though I don't personally relate to him at all. It was simply that good and Torgal is best boy.
 
-<img src="img/TorgalCliveRosfieldGIF_2.gif" class="modal-smallimg">
+<img src="img/game/ffxvi/TorgalCliveGIF.gif" class="modal-smallimg">
