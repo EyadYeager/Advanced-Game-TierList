@@ -15,7 +15,7 @@ async function openModalWithMarkdown(fileName) {
 
     try {
         // Try the Games folder first
-        let response = await fetch(`Text/Games/${fileName}.md`);
+        let response = await fetch(`Text/Game/${fileName}.md`);
 
         // If Games fails, try the Anime folder
         if (!response.ok) {
