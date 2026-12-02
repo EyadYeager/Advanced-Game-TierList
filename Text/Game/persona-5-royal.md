@@ -1,6 +1,6 @@
 # 1-Tier: Persona 5 Royal
 
-<img src="img/game/Persona5/LoadingScreen.jpg" class="modal-bigimg">
+<img src="img/game/persona5/LoadingScreen.jpg" class="modal-bigimg">
 
 ## 🪓 Combat System & Leviathan Axe
 
