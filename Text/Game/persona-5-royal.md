@@ -4,7 +4,7 @@
 
 ## 📖 Story
 
-Detail what you love about the combat feel, the weight of the Leviathan Axe, and the rune abilities.
+Whilst the story isn't the main attraction for the game, I still really enjoyed it. The themes of the story is quite interesting. The themes of growing up and becoming someone yourself/independent in a society with a group harmony mindset, not exactly a very individualistic ideal is fun, interesting and juxtaposing.
 
 ---
 
